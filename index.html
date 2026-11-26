@@ -224,6 +224,13 @@ html.cf-on, html.cf-on * { cursor: none !important; }
 .contact-submit:hover {
   opacity: 1; background-color: transparent; border: 1px solid #9eef16; color: #9eef16;
 }
+.subscribe-submit {
+  background-color: #9eef16; border-color: #9eef16; color: #000000;
+  transition: background-color 0.2s, color 0.2s;
+}
+.subscribe-submit:hover {
+  opacity: 1; background-color: transparent; border: 1px solid #9eef16; color: #9eef16;
+}
 .submit[disabled] { opacity: 0.55; pointer-events: none; }
 .note { font-family: var(--font-mono); font-size: 12px; color: var(--dim); text-align: center; margin: 0; letter-spacing: 0.04em; }
 .status { font-family: var(--font-mono); font-size: 13px; margin: 0; min-height: 1.2em; letter-spacing: 0.04em; }
@@ -512,7 +519,7 @@ html.cf-on, html.cf-on * { cursor: none !important; }
           </div>
           <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
           <label class="check"><input type="checkbox" name="digest" checked> Send me a weekly digest instead of individual emails</label>
-          <button class="submit" type="submit">Subscribe</button>
+          <button class="submit subscribe-submit" type="submit">Subscribe</button>
           <p class="status" role="status" aria-live="polite"></p>
         </form>
       </div>
