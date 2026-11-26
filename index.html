@@ -85,6 +85,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   transition: background 0.2s, color 0.2s;
 }
 .btn:hover { background: var(--accent); color: #04110a; }
+.hero-nav a[href="#contact"] {
+  background-color: #9eef16; border-color: #9eef16; color: #000000;
+}
+.hero-nav a[href="#contact"]:hover {
+  background-color: transparent; border: 1px solid #9eef16; color: #9eef16;
+}
 
 /* Scroll-revealed slogan */
 .story { height: 240vh; margin-top: 40px; }
@@ -211,6 +217,13 @@ html.cf-on, html.cf-on * { cursor: none !important; }
   border: 1px solid var(--accent); background: var(--accent); color: #04110a; transition: opacity 0.2s;
 }
 .submit:hover { opacity: 0.88; }
+.contact-submit {
+  background-color: #9eef16; border-color: #9eef16; color: #000000;
+  transition: background-color 0.2s, color 0.2s;
+}
+.contact-submit:hover {
+  opacity: 1; background-color: transparent; border: 1px solid #9eef16; color: #9eef16;
+}
 .submit[disabled] { opacity: 0.55; pointer-events: none; }
 .note { font-family: var(--font-mono); font-size: 12px; color: var(--dim); text-align: center; margin: 0; letter-spacing: 0.04em; }
 .status { font-family: var(--font-mono); font-size: 13px; margin: 0; min-height: 1.2em; letter-spacing: 0.04em; }
@@ -440,7 +453,7 @@ html.cf-on, html.cf-on * { cursor: none !important; }
         </div>
         <input type="text" name="subject" placeholder="Subject (optional)" aria-label="Subject">
         <textarea name="message" placeholder="Your message" required aria-label="Message"></textarea>
-        <button class="submit" type="submit">Send message</button>
+        <button class="submit contact-submit" type="submit">Send message</button>
         <p class="status" role="status" aria-live="polite"></p>
       </form>
     </div>
